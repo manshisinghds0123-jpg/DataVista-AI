@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: datavista-ai-backend
+    runtime: python
+    plan: starter
+    pythonVersion: "3.11.11"
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 2 --threads 4 --timeout 120 "app:create_app()"
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: FLASK_DEBUG
+        value: "false"
+      - key: ALLOW_DEV_AUTH
+        value: "false"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-4-hydrogen
+      - key: FIREBASE_CREDENTIALS_JSON
+        value: ""
+      - key: FIREBASE_CREDENTIAL_BASE64
+        value: ""
+      - key: FIREBASE_CREDENTIAL_PATH
+        value: ""
+      - key: FIREBASE_PROJECT_ID
+        value: ""
+      - key: FIREBASE_STORAGE_BUCKET
+        value: ""
+      - key: CORS_ORIGINS
+        value: "http://localhost:3000,http://localhost:5173"
+      - key: MAX_UPLOAD_SIZE_MB
+        value: "50"
