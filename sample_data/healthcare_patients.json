@@ -1,0 +1,30 @@
+{
+  "dataset_name": "Healthcare Outpatient Cohort",
+  "records": [
+    {"patient_id": "P-1001", "department": "Cardiology", "age": 62, "bmi": 28.4, "systolic_bp": 142, "length_of_stay_days": 5, "treatment_cost": 4800, "readmitted_30d": "No", "visit_date": "2025-01-10"},
+    {"patient_id": "P-1002", "department": "Orthopedics", "age": 45, "bmi": 24.9, "systolic_bp": 124, "length_of_stay_days": 3, "treatment_cost": 3200, "readmitted_30d": "No", "visit_date": "2025-01-18"},
+    {"patient_id": "P-1003", "department": "Cardiology", "age": 71, "bmi": 31.2, "systolic_bp": 156, "length_of_stay_days": 8, "treatment_cost": 7900, "readmitted_30d": "Yes", "visit_date": "2025-02-02"},
+    {"patient_id": "P-1004", "department": "Neurology", "age": 54, "bmi": 26.1, "systolic_bp": 132, "length_of_stay_days": 6, "treatment_cost": 6100, "readmitted_30d": "No", "visit_date": "2025-02-14"},
+    {"patient_id": "P-1005", "department": "Pediatrics", "age": 12, "bmi": 18.5, "systolic_bp": 106, "length_of_stay_days": 2, "treatment_cost": 1500, "readmitted_30d": "No", "visit_date": "2025-02-22"},
+    {"patient_id": "P-1006", "department": "Oncology", "age": 67, "bmi": 23.8, "systolic_bp": 138, "length_of_stay_days": 10, "treatment_cost": 11200, "readmitted_30d": "Yes", "visit_date": "2025-03-05"},
+    {"patient_id": "P-1007", "department": "Orthopedics", "age": 38, "bmi": 25.4, "systolic_bp": 118, "length_of_stay_days": 2, "treatment_cost": 2700, "readmitted_30d": "No", "visit_date": "2025-03-19"},
+    {"patient_id": "P-1008", "department": "Cardiology", "age": 59, "bmi": 29.7, "systolic_bp": 148, "length_of_stay_days": 7, "treatment_cost": 6800, "readmitted_30d": "No", "visit_date": "2025-04-04"},
+    {"patient_id": "P-1009", "department": "Neurology", "age": 64, "bmi": 27.6, "systolic_bp": 144, "length_of_stay_days": 9, "treatment_cost": 8400, "readmitted_30d": "Yes", "visit_date": "2025-04-16"},
+    {"patient_id": "P-1010", "department": "Pediatrics", "age": 9, "bmi": 17.2, "systolic_bp": 102, "length_of_stay_days": 1, "treatment_cost": 1100, "readmitted_30d": "No", "visit_date": "2025-04-27"},
+    {"patient_id": "P-1011", "department": "Oncology", "age": 73, "bmi": 22.4, "systolic_bp": 136, "length_of_stay_days": 12, "treatment_cost": 13400, "readmitted_30d": "Yes", "visit_date": "2025-05-09"},
+    {"patient_id": "P-1012", "department": "Cardiology", "age": 51, "bmi": 27.9, "systolic_bp": 134, "length_of_stay_days": 4, "treatment_cost": 4100, "readmitted_30d": "No", "visit_date": "2025-05-20"},
+    {"patient_id": "P-1013", "department": "Orthopedics", "age": 49, "bmi": 26.8, "systolic_bp": 126, "length_of_stay_days": 4, "treatment_cost": 3900, "readmitted_30d": "No", "visit_date": "2025-06-03"},
+    {"patient_id": "P-1014", "department": "Neurology", "age": 57, "bmi": 28.1, "systolic_bp": 139, "length_of_stay_days": 6, "treatment_cost": 5900, "readmitted_30d": "No", "visit_date": "2025-06-15"},
+    {"patient_id": "P-1015", "department": "Oncology", "age": 66, "bmi": 24.1, "systolic_bp": 131, "length_of_stay_days": 9, "treatment_cost": 10500, "readmitted_30d": "No", "visit_date": "2025-06-28"},
+    {"patient_id": "P-1016", "department": "Cardiology", "age": 76, "bmi": 32.5, "systolic_bp": 162, "length_of_stay_days": 11, "treatment_cost": 9800, "readmitted_30d": "Yes", "visit_date": "2025-07-11"},
+    {"patient_id": "P-1017", "department": "Pediatrics", "age": 14, "bmi": 19.3, "systolic_bp": 108, "length_of_stay_days": 2, "treatment_cost": 1650, "readmitted_30d": "No", "visit_date": "2025-07-24"},
+    {"patient_id": "P-1018", "department": "Orthopedics", "age": 42, "bmi": 25.0, "systolic_bp": 121, "length_of_stay_days": 3, "treatment_cost": 3100, "readmitted_30d": "No", "visit_date": "2025-08-06"},
+    {"patient_id": "P-1019", "department": "Neurology", "age": 61, "bmi": 29.0, "systolic_bp": 145, "length_of_stay_days": 7, "treatment_cost": 7100, "readmitted_30d": "No", "visit_date": "2025-08-19"},
+    {"patient_id": "P-1020", "department": "Oncology", "age": 69, "bmi": 23.5, "systolic_bp": 135, "length_of_stay_days": 11, "treatment_cost": 12300, "readmitted_30d": "Yes", "visit_date": "2025-09-02"},
+    {"patient_id": "P-1021", "department": "Cardiology", "age": 55, "bmi": 28.0, "systolic_bp": 137, "length_of_stay_days": 5, "treatment_cost": 5200, "readmitted_30d": "No", "visit_date": "2025-09-14"},
+    {"patient_id": "P-1022", "department": "Orthopedics", "age": 36, "bmi": 24.2, "systolic_bp": 119, "length_of_stay_days": 2, "treatment_cost": 2600, "readmitted_30d": "No", "visit_date": "2025-09-26"},
+    {"patient_id": "P-1023", "department": "Pediatrics", "age": 7, "bmi": 16.4, "systolic_bp": 98, "length_of_stay_days": 1, "treatment_cost": 1050, "readmitted_30d": "No", "visit_date": "2025-10-08"},
+    {"patient_id": "P-1024", "department": "Neurology", "age": 68, "bmi": 30.1, "systolic_bp": 150, "length_of_stay_days": 9, "treatment_cost": 8900, "readmitted_30d": "Yes", "visit_date": "2025-10-20"},
+    {"patient_id": "P-1025", "department": "Cardiology", "age": 63, "bmi": 29.4, "systolic_bp": 146, "length_of_stay_days": 6, "treatment_cost": 6300, "readmitted_30d": "No", "visit_date": "2025-11-03"}
+  ]
+}
